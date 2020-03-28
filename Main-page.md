@@ -4,7 +4,7 @@ Here's a brief overview of what some of the files do.
 
 * **netlify.toml** contains instructions used by the Netlify platform for building the static files it hosts.
 * **build.sh** is a bash script that installs the `pip` dependencies listed in **requirements.txt** as well as **moreutils** which contains the `sponge` command used as part of a build step.
-* `freezer.py` builds the static files from the Flask application. It's basically an entry point for Frozen Flask.
+* **freezer.py** builds the static files from the Flask application. It's basically an entry point for Frozen Flask.
 
 No third party software is distributed directly in this repository, and no dependencies are actually part of the *final product* - the compiled website. The CC0 license applied to this repository **does not apply to the dependencies** which have their own licenses which should be respected, and that users of the code in this repository should be aware of.
 
@@ -27,6 +27,6 @@ Dependencies installed by build.sh include:
   * License: MIT License
   * Author: Mike Spindel
 * [moreutils](https://joeyh.name/code/moreutils/)
- * Provides `sponge` unix tool.
- * License: GPL Version 2
- * Author: Joey Hess
+  * Provides `sponge` unix tool.
+  * License: GPL Version 2
+  * Author: Joey Hess
